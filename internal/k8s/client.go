@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/phanivarun05/kubeclusterflow/config"
+	"github.com/phanivarun05/kubeclusterflowDesktop/config"
 
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/client-go/kubernetes"

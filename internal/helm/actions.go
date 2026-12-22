@@ -6,8 +6,8 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/phanivarun05/kubeclusterflow/config"
-	"github.com/phanivarun05/kubeclusterflow/internal/logger"
+	"github.com/phanivarun05/kubeclusterflowDesktop/config"
+	"github.com/phanivarun05/kubeclusterflowDesktop/internal/logger"
 
 	"helm.sh/helm/v3/pkg/action"
 	"helm.sh/helm/v3/pkg/chart/loader"

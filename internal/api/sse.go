@@ -4,7 +4,7 @@ import (
 	"sync"
 	//"net/http"
 	//"encoding/json"
-	"github.com/phanivarun05/kubeclusterflow/internal/lineage"
+	"github.com/phanivarun05/kubeclusterflowDesktop/internal/lineage"
 )
 
 type SSEClient struct {

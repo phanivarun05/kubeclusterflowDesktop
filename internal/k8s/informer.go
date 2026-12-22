@@ -6,9 +6,9 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/phanivarun05/kubeclusterflow/internal/lineage"
-	"github.com/phanivarun05/kubeclusterflow/internal/localcache"
-	"github.com/phanivarun05/kubeclusterflow/internal/logger"
+	"github.com/phanivarun05/kubeclusterflowDesktop/internal/lineage"
+	"github.com/phanivarun05/kubeclusterflowDesktop/internal/localcache"
+	"github.com/phanivarun05/kubeclusterflowDesktop/internal/logger"
 
 	v1 "k8s.io/api/core/v1"
 	"k8s.io/client-go/informers"

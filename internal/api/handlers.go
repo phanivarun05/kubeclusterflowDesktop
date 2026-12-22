@@ -8,13 +8,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/phanivarun05/kubeclusterflow/internal/helm"
+	"github.com/phanivarun05/kubeclusterflowDesktop/internal/helm"
 	"k8s.io/apimachinery/pkg/api/errors"
 
 	//"github.com/phanivarun05/kubeclusterflow/internal/logger"
-	"github.com/phanivarun05/kubeclusterflow/internal/k8s"
-	"github.com/phanivarun05/kubeclusterflow/internal/lineage"
-	"github.com/phanivarun05/kubeclusterflow/internal/localcache"
+	"github.com/phanivarun05/kubeclusterflowDesktop/internal/k8s"
+	"github.com/phanivarun05/kubeclusterflowDesktop/internal/lineage"
+	"github.com/phanivarun05/kubeclusterflowDesktop/internal/localcache"
 )
 
 // Helper func to get query params

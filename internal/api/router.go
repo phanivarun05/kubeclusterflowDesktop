@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/phanivarun05/kubeclusterflow/internal/localcache"
-	"github.com/phanivarun05/kubeclusterflow/internal/logger"
+	"github.com/phanivarun05/kubeclusterflowDesktop/internal/localcache"
+	"github.com/phanivarun05/kubeclusterflowDesktop/internal/logger"
 )
 
 //go:embed all:ui/dist

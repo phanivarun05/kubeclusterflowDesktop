@@ -3,7 +3,7 @@ package localcache
 import (
 	"sync"
 
-	"github.com/phanivarun05/kubeclusterflow/internal/lineage"
+	"github.com/phanivarun05/kubeclusterflowDesktop/internal/lineage"
 )
 
 type MemoryCacheStore struct {
